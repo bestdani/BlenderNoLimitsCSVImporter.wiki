@@ -1,5 +1,7 @@
 # NoLimits 2 Track Spline Importer 
 
+[Releases](https://github.com/bestdani/BlenderNoLimitsCSVImporter/releases/)
+
 A small blender Add-on that allows to import track data from the NoLimits 2 Roller Coaster Simulation.
 ![](https://github.com/bestdani/BlenderNoLimitsCSVImporter/blob/blender2.8/docs/blender-track.jpg?raw=True)
 
